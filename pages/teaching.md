@@ -31,10 +31,12 @@ permalink: /teaching
 [자료](https://github.com/jaewon-cho/jaewon-cho.github.io/raw/refs/heads/main/assets/teaching/team_project.zip)<br/>
 [데이터](https://github.com/jaewon-cho/jaewon-cho.github.io/raw/refs/heads/main/assets/teaching/data.zip)<br/>
 
--1차 발표 내용 (< 15분) <br/>
+-1차 발표 내용 (< 20분) <br/>
 1) 실험 데이터 설명
 2) 생명과학 분야에서 Simulation 하려는 이유
-3) Simulation 전략 소개
+3) Simulation 전략
+4) Simulation 결과
+5) 고찰 (discussion)
 
 00.[test_image](https://raw.githubusercontent.com/jaewon-cho/jaewon-cho.github.io/main/assets/img/job.png)<br/>
 
