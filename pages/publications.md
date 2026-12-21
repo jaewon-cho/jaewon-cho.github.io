@@ -5,15 +5,13 @@ permalink: /publications
 ---
 
 
-[2026](#2026) [2025](#2025) [Post-doc](#Post-doc) [PhD](#PhD) [Master](#Master)
+[2026](#2026) [Post-doc](#Post-doc) [PhD](#PhD) [Master](#Master)
 
 ## <a id="2026"></a>2026
 2 Heechang Moon, …, **Jae-Won Cho**, …, Yohan Oh, [*Developmentally Guided Differentiation of VentralMidbrain Dopaminergic Cells Validated inProteopathy-Based Parkinson’s Disease Models*](https://doi.org/10.1002/advs.78007), Advanced Science, 202609
 
 1 **Jae-Won Cho**, [*Benchmarking the prediction of responding cells to perturbations affecting both gene expression and cellular abundance using scRNA sequencing*](https://doi.org/10.1038/s41598-026-54526-9), Scientific Reports, 202605
 
-## <a id="2025"></a>2025
-Nothing <br/>
 
 ## <a id="Post-doc"></a>Post-doc (12)
 12 XIXI ZHANG, SHERIN XIRENAYI, YE ZAHO, WEN WANG, YUYANG HAN, MIGUEL SOBRAL, SHAWN KANG, CHI ZHANG, GRAHAM L. BARLOW, JASON PYRDOL, **JAE-WON CHO**, …, KAI W. WUCHERPFENNIG, [*The CARM1 epigenetic enzyme inhibits cross-presenting dendritic cell function in cancer immunity*](https://www.science.org/doi/10.1126/science.aea1200), Science, 202607
